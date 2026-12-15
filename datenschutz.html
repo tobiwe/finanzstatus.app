@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Datenschutzerklärung für die Website und App FinanzStatus.">
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#075ed7">
+    <title>Datenschutz – FinanzStatus</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="FinanzStatus – Startseite">
+          <span class="brand-mark" aria-hidden="true">F</span>
+          <span>FinanzStatus</span>
+        </a>
+        <nav class="main-nav" aria-label="Hauptnavigation">
+          <ul>
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="impressum.html">Impressum</a></li>
+            <li><a href="datenschutz.html" aria-current="page">Datenschutz</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <header class="legal-hero">
+        <div class="container">
+          <span class="eyebrow">Datenschutz</span>
+          <h1>Datenschutzerklärung</h1>
+          <p>
+            Informationen zur Verarbeitung personenbezogener Daten bei Nutzung dieser
+            Website und der App FinanzStatus.
+          </p>
+        </div>
+      </header>
+
+      <section class="section">
+        <div class="container legal-layout">
+          <nav class="legal-nav" aria-label="Abschnitte der Datenschutzerklärung">
+            <strong>Inhalt</strong>
+            <ul>
+              <li><a href="#verantwortlicher">Verantwortlicher</a></li>
+              <li><a href="#website">Website</a></li>
+              <li><a href="#app">App</a></li>
+              <li><a href="#rechte">Ihre Rechte</a></li>
+              <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+          </nav>
+
+          <div class="legal-content">
+            <section id="verantwortlicher" aria-labelledby="verantwortlicher-title">
+              <h2 id="verantwortlicher-title">1. Verantwortlicher</h2>
+              <div class="placeholder" role="note">
+                <strong>TODO – Verantwortlichen ergänzen</strong>
+                Bitte Name oder Firma, Anschrift und eine erreichbare Kontakt-E-Mail eintragen.
+                Bei einer gesetzlichen Vertretung sind auch deren Angaben anzugeben.
+              </div>
+              <p>
+                [Vor- und Nachname / Firma]<br>
+                [Straße und Hausnummer]<br>
+                [Postleitzahl und Ort]<br>
+                E-Mail: <a href="mailto:[E-MAIL-ADRESSE]">[E-MAIL-ADRESSE]</a>
+              </p>
+            </section>
+
+            <section id="website" aria-labelledby="website-title">
+              <h2 id="website-title">2. Nutzung der Website</h2>
+              <h3>2.1 Hosting und Server-Protokolle</h3>
+              <p>
+                Diese Website wird als statische Website bereitgestellt. Beim Aufruf können
+                technisch notwendige Daten an den Server des Hosting-Anbieters übertragen werden,
+                insbesondere IP-Adresse, Zeitpunkt des Abrufs, angeforderte Datei, Browsertyp,
+                Betriebssystem und Referrer-URL. Welche Daten tatsächlich verarbeitet werden,
+                hängt vom eingesetzten Hosting-Dienst ab.
+              </p>
+              <div class="placeholder" role="note">
+                <strong>TODO – Hosting ergänzen</strong>
+                Bitte Hosting-Anbieter, Standort beziehungsweise Serverstandort, Vertragsart,
+                Auftragsverarbeitungsvereinbarung und Speicherdauer der Server-Protokolle ergänzen.
+              </div>
+
+              <h3>2.2 Cookies, Tracker und Analytics</h3>
+              <p>
+                Diese Website verwendet keine Cookies, keine Analyse- oder Tracking-Dienste
+                und keine externen Schrift-, Icon- oder Content-CDNs. Es werden keine
+                Einwilligungs-Cookies gesetzt.
+              </p>
+
+              <h3>2.3 Externe Inhalte und Links</h3>
+              <p>
+                Die Website bindet keine externen Inhalte ein. Wenn Sie auf einen externen Link
+                klicken, gelten die Datenschutzbestimmungen des jeweiligen Anbieters. Ein
+                zukünftiger Google-Play-Store-Link kann beim Aufruf des Store-Angebots
+                Datenverarbeitung durch Google auslösen.
+              </p>
+            </section>
+
+            <section id="app" aria-labelledby="app-title">
+              <h2 id="app-title">3. Nutzung der App FinanzStatus</h2>
+              <p>
+                Für die App gelten die nachstehenden Grundsätze. Die konkreten Funktionen,
+                Datenarten und Verarbeitungsvorgänge müssen vor Veröffentlichung anhand der
+                tatsächlichen App-Version geprüft und ergänzt werden.
+              </p>
+              <div class="placeholder" role="note">
+                <strong>TODO – Veröffentlichung prüfen</strong>
+                Vor einer Veröffentlichung sind die tatsächlichen Berechtigungen sowie
+                mögliche Drittanbieter-Dienste der veröffentlichten App-Version zu prüfen.
+              </div>
+
+              <h3>3.1 Lokale Finanzdaten</h3>
+              <p>
+                FinanzStatus speichert Vermögenswerte, Verbindlichkeiten, datierte Snapshots,
+                Ziele und App-Einstellungen lokal auf dem Gerät. Dafür wird eine SQLite-Datenbank
+                verwendet. Einstellungen sowie ursprüngliche Kredithöhen werden zusätzlich über
+                SharedPreferences gespeichert. Eine Cloud-Synchronisierung ist nicht implementiert.
+                Über die Einstellungen kann die Löschung aller Finanzdatensätze und ursprünglichen
+                Kredithöhen bestätigt werden; dabei werden die App-Einstellungen auf Standardwerte
+                zurückgesetzt.
+              </p>
+
+              <h3>3.2 Backups und Datenexport</h3>
+              <p>
+                Die App kann Finanzdaten als JSON-Backup exportieren und ein bestehendes Backup
+                nach Bestätigung importieren. Der Export beziehungsweise Import erfolgt über
+                die vom Betriebssystem bereitgestellte Datei-Funktion. Die App überträgt diese
+                Daten nicht automatisch an einen Server. Wo eine exportierte Datei gespeichert
+                wird, bestimmt der Nutzer beziehungsweise das Betriebssystem.
+              </p>
+
+              <h3>3.3 Keine Analyse, Werbung oder Zahlungen</h3>
+              <p>
+                Die App verwendet keine Analyse- oder Tracking-Dienste, keine Werbung und keine
+                Kauf-, Zahlungs- oder Paywall-Integration. Es werden keine Finanzdaten automatisch
+                an Dritte übermittelt. Welche Betriebssystem-Berechtigungen die veröffentlichte
+                App-Version tatsächlich benötigt, ist vor Veröffentlichung zu prüfen.
+              </p>
+            </section>
+
+            <section id="rechte" aria-labelledby="rechte-title">
+              <h2 id="rechte-title">4. Ihre Rechte</h2>
+              <p>
+                Soweit eine Verarbeitung personenbezogener Daten stattfindet, haben Sie nach
+                den geltenden Datenschutzvorschriften insbesondere das Recht auf Auskunft,
+                Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit
+                sowie Widerspruch gegen eine Verarbeitung. Außerdem besteht ein Beschwerderecht
+                bei einer zuständigen Datenschutzaufsichtsbehörde.
+              </p>
+              <p>
+                Eine Einwilligung können Sie, sofern eine Verarbeitung auf Einwilligung beruht,
+                jederzeit für die Zukunft widerrufen. Die Rechtmäßigkeit der bis zum Widerruf
+                erfolgten Verarbeitung bleibt davon unberührt.
+              </p>
+            </section>
+
+            <section id="kontakt" aria-labelledby="kontakt-title">
+              <h2 id="kontakt-title">5. Kontakt zum Datenschutz</h2>
+              <p>
+                Für Fragen zur Verarbeitung personenbezogener Daten oder zur Ausübung Ihrer
+                Rechte können Sie sich an die unten genannte Kontaktstelle wenden.
+              </p>
+              <div class="placeholder" role="note">
+                <strong>TODO – Datenschutzkontakt ergänzen</strong>
+                Bitte eine erreichbare E-Mail-Adresse und gegebenenfalls einen Datenschutzbeauftragten
+                einschließlich Kontaktdaten eintragen.
+              </div>
+              <p>
+                E-Mail: <a href="mailto:[E-MAIL-ADRESSE]">[E-MAIL-ADRESSE]</a>
+              </p>
+            </section>
+
+            <section aria-labelledby="stand-title">
+              <h2 id="stand-title">6. Aktualität dieser Erklärung</h2>
+              <p>
+                Diese Datenschutzerklärung wird angepasst, wenn sich die Website, die App,
+                die Rechtslage oder die Datenverarbeitung ändern.
+              </p>
+              <p><strong>Stand:</strong> [DATUM EINTRAGEN]</p>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">© <span aria-label="aktuelles Jahr">2026</span> FinanzStatus</p>
+        <nav aria-label="Rechtliches">
+          <ul class="footer-links">
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="impressum.html">Impressum</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
